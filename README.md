@@ -1,4 +1,8 @@
 # LoveMinas
+
+**BAIXAR ARQUIVO .JAR**
+https://drive.google.com/file/d/1E4LyfdvyiAwSyunIU_BiwJQGkv28Rebm/view
+
 Advanced Minecraft mines system plugin
 ⛏️ lvMinas - Sistema Avançado de Minas para Servidores Minecraft
 
